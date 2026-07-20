@@ -1,0 +1,74 @@
+{
+  "name": "@talocode/doculane",
+  "version": "0.1.0",
+  "description": "Office document CLI for agents — read, write, and edit Word, Excel, PowerPoint without Office installed",
+  "type": "module",
+  "bin": {
+    "doculane": "./bin/doculane.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "bin",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli/index.js",
+    "mcp": "node dist/mcp/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --import tsx --test tests/*.test.ts",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "office",
+    "word",
+    "excel",
+    "powerpoint",
+    "documents",
+    "cli",
+    "agents",
+    "mcp",
+    "sdk",
+    "talocode"
+  ],
+  "author": "Talocode",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talocode/doculane.git"
+  },
+  "homepage": "https://github.com/talocode/doculane#readme",
+  "bugs": {
+    "url": "https://github.com/talocode/doculane/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "docx": "^8.5.0",
+    "pptxgenjs": "^3.12.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "tsx": "^4.19.0"
+  }
+}
