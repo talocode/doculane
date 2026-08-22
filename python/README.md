@@ -2,7 +2,7 @@
 
 **Office document CLI for agents — read, write, and edit Word, Excel, PowerPoint without Office installed.**
 
-[![PyPI version](https://badge.fury.io/py/talocode-doculane.svg)](https://pypi.org/project/talocode-doculane/)
+[![PyPI version](https://badge.fury.io/py/doculane.svg)](https://pypi.org/project/doculane/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Open-source CLI and SDK that give coding agents direct access to Office documents — Word (.docx), Excel (.xlsx), and PowerPoint (.pptx). No Microsoft Office installation required.
@@ -21,16 +21,16 @@ Part of [Talocode](https://talocode.site): open tools people trust, hosted power
 ## Install
 
 ```bash
-pip install talocode-doculane
+pip install doculane
 ```
 
 With optional dependencies:
 
 ```bash
-pip install talocode-doculane[all]  # Excel + Word + PowerPoint
-pip install talocode-doculane[excel]  # Excel only
-pip install talocode-doculane[word]  # Word only
-pip install talocode-doculane[powerpoint]  # PowerPoint only
+pip install doculane[all]  # Excel + Word + PowerPoint
+pip install doculane[excel]  # Excel only
+pip install doculane[word]  # Word only
+pip install doculane[powerpoint]  # PowerPoint only
 ```
 
 ## Quickstart
@@ -114,9 +114,9 @@ pytest
 
 | Package | Install |
 |---------|---------|
-| DocuLane (this package) | `pip install talocode-doculane` |
+| DocuLane (this package) | `pip install doculane` |
 | ContextLane | `pip install contextlane` |
-| DevTool | `pip install talocode-devtool` |
+| DevTool | `pip install devtool-lane` |
 
 ## Talocode ecosystem
 
@@ -145,7 +145,7 @@ More: [github.com/talocode](https://github.com/talocode) · [talocode.site](http
 ## Links
 
 - GitHub: https://github.com/talocode/doculane
-- PyPI: https://pypi.org/project/talocode-doculane
+- PyPI: https://pypi.org/project/doculane
 - Docs: https://docs.talocode.site
 - API base: `https://api.talocode.site`
 

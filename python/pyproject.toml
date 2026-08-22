@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "talocode-doculane"
+name = "doculane"
 version = "0.1.0"
 description = "Office document CLI for agents — read, write, and edit Word, Excel, PowerPoint without Office installed"
 readme = "README.md"

@@ -33,7 +33,7 @@ npx @talocode/doculane@latest health
 Python:
 
 ```bash
-pip install talocode-doculane
+pip install doculane
 ```
 
 ## Quickstart
@@ -184,9 +184,9 @@ npm run mcp
 
 | Package | Install |
 |---------|---------|
-| DocuLane (this package) | `npm i @talocode/doculane` · `pip install talocode-doculane` |
+| DocuLane (this package) | `npm i @talocode/doculane` · `pip install doculane` |
 | ContextLane | `pip install contextlane` |
-| DevTool | `pip install talocode-devtool` |
+| DevTool | `pip install devtool-lane` |
 
 ## Talocode ecosystem
 
